@@ -1,16 +1,74 @@
-# React + Vite
+# CS2 Case Opening Simulator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Schulprojekt Modul 294 (Frontend mit React).
+Eine Web-App, in der man CS2-Cases öffnen kann. Der gezogene Skin landet im Inventar, wo man ihn ansehen, mit einer Notiz versehen und verkaufen kann. Die Oberfläche ist auf Englisch.
 
-Currently, two official plugins are available:
+Die Skin- und Case-Daten stammen aus der öffentlichen ByMykel CSGO-API (https://github.com/ByMykel/CSGO-API) und sind für das Projekt gekürzt in `cs2-cases/src/data/cases.js` gespeichert.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Voraussetzungen
 
-## React Compiler
+- Node.js (inklusive npm)
+- Internetverbindung (die Bilder der Skins und Cases laden von Steam)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Starten
 
-## Expanding the ESLint configuration
+1. Repository klonen und in den Projektordner wechseln:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+   ```
+   git clone <Link zum Repository>
+   cd <Repository-Ordner>/cs2-cases
+   ```
+
+2. Abhängigkeiten installieren:
+
+   ```
+   npm install
+   ```
+
+3. Den Server (json-server) in einem **ersten** Terminal starten:
+
+   ```
+   npm run api
+   ```
+
+   Er läuft auf http://localhost:3000.
+
+4. Die App in einem **zweiten** Terminal starten:
+
+   ```
+   npm run dev
+   ```
+
+5. Im Browser http://localhost:5173 öffnen.
+
+Beide Terminals müssen laufen, sonst kann die App keine Daten laden.
+
+## Login
+
+Das Inventar ist nur nach dem Login erreichbar.
+
+- Benutzername: `player`
+- Passwort: `cs2`
+
+## Seiten
+
+| Adresse          | Seite                       | Login nötig |
+| ---------------- | --------------------------- | ----------- |
+| `/`              | Startseite                  | nein        |
+| `/login`         | Login                       | nein        |
+| `/cases`         | Alle Cases                  | nein        |
+| `/cases/:id`     | Case-Details und Öffnen     | nein        |
+| `/inventory`     | Inventar (Liste, Verkaufen) | ja          |
+| `/inventory/:id` | Skin-Details und Notiz      | ja          |
+
+## Funktionen
+
+- Cases ansehen und öffnen (Zufall mit den Chancen aus dem Spiel)
+- Gezogenen Skin im Inventar speichern
+- Inventar anzeigen, mit Anzeige beim Laden und bei einem Fehler
+- Notiz zu einem Skin bearbeiten
+- Skin verkaufen (mit Rückfrage)
+
+## Dokumentation
+
+Die Dokumentation liegt als PDF in `docs/documentation.pdf`.
