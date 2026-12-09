@@ -1,26 +1,6 @@
 {
   "inventory": [
     {
-      "id": "1",
-      "name": "Dual Berettas | Hideout",
-      "rarity": "Mil-Spec Grade",
-      "color": "#4b69ff",
-      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL0kp_0-B1f-vOiV6ZoMvWHGmaD_uJzpOloQxa0hxQpjDGMnYftb3-WbQ92WcZ4EeFZs0TtxIfvZr_m7wXW2I0TySv93ywd5yxu5-0FAPE7uvqA-FxXgtE",
-      "caseName": "Kilowatt Case",
-      "openedAt": "2026-12-07",
-      "note": ""
-    },
-    {
-      "id": "2",
-      "name": "Desert Eagle | Naga",
-      "rarity": "Restricted",
-      "color": "#8847ff",
-      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk7uORbKFsJ_yWMWmRxu9JvOhuRz39zEx06jjWm4n8Ii6WPFQhA5YjE7MJskPrwdTuZb7htlHbg9oTzCn2hjQJsHhQd9ynBw",
-      "caseName": "Chroma Case",
-      "openedAt": "2026-12-08",
-      "note": ""
-    },
-    {
       "id": "3",
       "name": "M4A4 | Buzz Kill",
       "rarity": "Covert",
@@ -29,6 +9,107 @@
       "caseName": "Glove Case",
       "openedAt": "2026-12-09",
       "note": ""
+    },
+    {
+      "name": "Dual Berettas | Hideout",
+      "rarity": "Mil-Spec Grade",
+      "color": "#4b69ff",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL0kp_0-B1f-vOiV6ZoMvWHGmaD_uJzpOloQxa0hxQpjDGMnYftb3-WbQ92WcZ4EeFZs0TtxIfvZr_m7wXW2I0TySv93ywd5yxu5-0FAPE7uvqA-FxXgtE",
+      "caseName": "Kilowatt Case",
+      "openedAt": "2026-12-09T10:31:54.031Z",
+      "note": "",
+      "id": "I3u_3MPpOrs"
+    },
+    {
+      "name": "Dual Berettas | Hideout",
+      "rarity": "Mil-Spec Grade",
+      "color": "#4b69ff",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL0kp_0-B1f-vOiV6ZoMvWHGmaD_uJzpOloQxa0hxQpjDGMnYftb3-WbQ92WcZ4EeFZs0TtxIfvZr_m7wXW2I0TySv93ywd5yxu5-0FAPE7uvqA-FxXgtE",
+      "caseName": "Kilowatt Case",
+      "openedAt": "2026-12-09T10:31:54.302Z",
+      "note": "",
+      "id": "--ePJgDfyns"
+    },
+    {
+      "name": "Dual Berettas | Hideout",
+      "rarity": "Mil-Spec Grade",
+      "color": "#4b69ff",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL0kp_0-B1f-vOiV6ZoMvWHGmaD_uJzpOloQxa0hxQpjDGMnYftb3-WbQ92WcZ4EeFZs0TtxIfvZr_m7wXW2I0TySv93ywd5yxu5-0FAPE7uvqA-FxXgtE",
+      "caseName": "Kilowatt Case",
+      "openedAt": "2026-12-09T10:31:54.517Z",
+      "note": "",
+      "id": "4PMOcTpg0Tc"
+    },
+    {
+      "name": "Dual Berettas | Hideout",
+      "rarity": "Mil-Spec Grade",
+      "color": "#4b69ff",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL0kp_0-B1f-vOiV6ZoMvWHGmaD_uJzpOloQxa0hxQpjDGMnYftb3-WbQ92WcZ4EeFZs0TtxIfvZr_m7wXW2I0TySv93ywd5yxu5-0FAPE7uvqA-FxXgtE",
+      "caseName": "Kilowatt Case",
+      "openedAt": "2026-12-09T10:31:54.731Z",
+      "note": "",
+      "id": "tLaRhv13dzo"
+    },
+    {
+      "name": "Nova | Dark Sigil",
+      "rarity": "Mil-Spec Grade",
+      "color": "#4b69ff",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL_kYDhwixU-fORbLZsK_uSHFicyOl-pK8xG3q1lk0l4m2HmI6odXiRbwF1CJchQbEI4RK8kNPiMb-24A3W3YoX02yg2YjfpjSA",
+      "caseName": "Kilowatt Case",
+      "openedAt": "2026-12-09T10:31:54.955Z",
+      "note": "",
+      "id": "Xs0f5puLdNI"
+    },
+    {
+      "name": "Glock-18 | Block-18",
+      "rarity": "Restricted",
+      "color": "#8847ff",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2kpnj9h1c4_2tY5tvMvmQBVidzuByouhoQRa_nBovp3PXzov9cyjDbwckXMMkF7IIthOwwNDmY-rq4AzfjItMyH_9iC0YuC04_a9cBk5_kH3q",
+      "caseName": "Kilowatt Case",
+      "openedAt": "2026-12-09T10:31:55.170Z",
+      "note": "",
+      "id": "tGjmTCk-6ko"
+    },
+    {
+      "name": "Nova | Dark Sigil",
+      "rarity": "Mil-Spec Grade",
+      "color": "#4b69ff",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL_kYDhwixU-fORbLZsK_uSHFicyOl-pK8xG3q1lk0l4m2HmI6odXiRbwF1CJchQbEI4RK8kNPiMb-24A3W3YoX02yg2YjfpjSA",
+      "caseName": "Kilowatt Case",
+      "openedAt": "2026-12-09T10:31:55.385Z",
+      "note": "",
+      "id": "-1X5mvHYWIc"
+    },
+    {
+      "name": "Nova | Dark Sigil",
+      "rarity": "Mil-Spec Grade",
+      "color": "#4b69ff",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL_kYDhwixU-fORbLZsK_uSHFicyOl-pK8xG3q1lk0l4m2HmI6odXiRbwF1CJchQbEI4RK8kNPiMb-24A3W3YoX02yg2YjfpjSA",
+      "caseName": "Kilowatt Case",
+      "openedAt": "2026-12-09T10:31:58.762Z",
+      "note": "",
+      "id": "KfPJbLguGZ0"
+    },
+    {
+      "name": "Dual Berettas | Hideout",
+      "rarity": "Mil-Spec Grade",
+      "color": "#4b69ff",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL0kp_0-B1f-vOiV6ZoMvWHGmaD_uJzpOloQxa0hxQpjDGMnYftb3-WbQ92WcZ4EeFZs0TtxIfvZr_m7wXW2I0TySv93ywd5yxu5-0FAPE7uvqA-FxXgtE",
+      "caseName": "Kilowatt Case",
+      "openedAt": "2026-12-09T10:31:59.806Z",
+      "note": "",
+      "id": "rsMMBxyOvUM"
+    },
+    {
+      "name": "Nova | Dark Sigil",
+      "rarity": "Mil-Spec Grade",
+      "color": "#4b69ff",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL_kYDhwixU-fORbLZsK_uSHFicyOl-pK8xG3q1lk0l4m2HmI6odXiRbwF1CJchQbEI4RK8kNPiMb-24A3W3YoX02yg2YjfpjSA",
+      "caseName": "Kilowatt Case",
+      "openedAt": "2026-12-09T10:55:40.043Z",
+      "note": "",
+      "id": "sw-Vc6K2adQ"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
