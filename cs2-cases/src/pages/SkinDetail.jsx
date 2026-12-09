@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { useParams } from 'react-router'
+import Banner from '../components/Banner'
 
 export default function SkinDetail() {
   const { id } = useParams()
@@ -52,27 +53,31 @@ export default function SkinDetail() {
   }
 
   if (error) {
-    return <p>{error}</p>
+    return <p className="status error">{error}</p>
   }
 
   if (!skin) {
-    return <p>Loading...</p>
+    return <p className="status">Loading...</p>
   }
 
   return (
     <div>
-      <h1>{skin.name}</h1>
+      <Banner title={skin.name} subtitle={`${skin.rarity} · ${skin.caseName}`} />
 
-      <img src={skin.image} alt={skin.name} width="200" />
+      <section className="section">
+        <div className="detail">
+          <div className="detail-image" style={{ '--c': skin.color }}>
+            <img src={skin.image} alt={skin.name} />
+          </div>
 
-      <p>{skin.rarity}</p>
-
-      <h2>My Note</h2>
-
-      <textarea value={note} onChange={(e) => setNote(e.target.value)} />
-
-      <button onClick={saveNote}>Save note</button>
-      {message && <p>{message}</p>}
+          <div>
+            <h2 className="section-title">My note</h2>
+            <textarea value={note} onChange={(e) => setNote(e.target.value)} />
+            <button onClick={saveNote}>Save note</button>
+            {message && <p className="notice">{message}</p>}
+          </div>
+        </div>
+      </section>
     </div>
   )
 }

@@ -1,4 +1,4 @@
-import { Link, Outlet, useNavigate } from 'react-router'
+import { NavLink, Outlet, useNavigate } from 'react-router'
 
 export default function Layout({ loggedIn, onLogout }) {
   const navigate = useNavigate()
@@ -10,17 +10,33 @@ export default function Layout({ loggedIn, onLogout }) {
 
   return (
     <div>
-      <nav>
-        <Link to="/">Home</Link>
-        <Link to="/cases">Cases</Link>
-        <Link to="/inventory">Inventory</Link>
-        {loggedIn ? (
-          <button onClick={handleLogout}>Logout</button>
-        ) : (
-          <Link to="/login">Login</Link>
-        )}
-      </nav>
-      <Outlet />
+      <header className="topbar">
+        <div className="topbar-inner">
+          <span className="brand">CS2 CASES</span>
+
+          <nav>
+            <NavLink to="/" end>
+              Home
+            </NavLink>
+            <NavLink to="/cases">Cases</NavLink>
+            <NavLink to="/inventory">Inventory</NavLink>
+          </nav>
+
+          {loggedIn ? (
+            <button className="secondary" onClick={handleLogout}>
+              Logout
+            </button>
+          ) : (
+            <NavLink to="/login" className="login-link">
+              Login
+            </NavLink>
+          )}
+        </div>
+      </header>
+
+      <main className="page">
+        <Outlet />
+      </main>
     </div>
   )
 }

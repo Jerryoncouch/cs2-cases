@@ -1,10 +1,25 @@
 import { useState, useEffect } from 'react'
 import { Link } from 'react-router'
+import { rarityChances } from '../data/cases'
+import Banner from '../components/Banner'
+
+// "AK-47 | Redline" wird zu { weapon: "AK-47", finish: "Redline" }
+function splitName(name) {
+  const [weapon, finish] = name.split(' | ')
+  return { weapon, finish }
+}
+
+// je weiter hinten in rarityChances, desto seltener
+function rarityRank(rarity) {
+  return rarityChances.findIndex((r) => r.rarity === rarity)
+}
 
 export default function Inventory() {
   const [items, setItems] = useState([])
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
+  const [filter, setFilter] = useState('All')
+  const [sort, setSort] = useState('rarest')
 
   useEffect(() => {
     async function loadInventory() {
@@ -27,8 +42,8 @@ export default function Inventory() {
     loadInventory()
   }, [])
 
-  async function handleSell(item) {
-    const confirmed = window.confirm('Do you really want to sell this skin?')
+  async function handleDelete(item) {
+    const confirmed = window.confirm('Do you really want to delete this skin?')
 
     if (!confirmed) return
 
@@ -38,7 +53,7 @@ export default function Inventory() {
       })
 
       if (!response.ok) {
-        throw new Error('Could not sell skin')
+        throw new Error('Could not delete skin')
       }
 
       setItems(items.filter((i) => i.id !== item.id))
@@ -48,29 +63,94 @@ export default function Inventory() {
   }
 
   if (loading) {
-    return <p>Loading...</p>
+    return <p className="status">Loading...</p>
   }
 
   if (error) {
-    return <p>{error}</p>
+    return <p className="status error">{error}</p>
   }
+
+  const shown = items
+    .filter((item) => filter === 'All' || item.rarity === filter)
+    .sort((a, b) => {
+      if (sort === 'rarest') {
+        return rarityRank(b.rarity) - rarityRank(a.rarity)
+      }
+      return b.openedAt.localeCompare(a.openedAt)
+    })
 
   return (
     <div>
-      <h1>My Inventory</h1>
+      <Banner
+        title="My Inventory"
+        subtitle={`${items.length} ${items.length === 1 ? 'skin' : 'skins'}`}
+      />
 
-      {items.map((item) => (
-        <div key={item.id}>
-          <img src={item.image} alt={item.name} width="150" />
-          <h2>{item.name}</h2>
-          <p>{item.rarity}</p>
-          <p>{item.caseName}</p>
+      <section className="section">
+        <h2 className="section-title">Your skins</h2>
 
-          <Link to={`/inventory/${item.id}`}>View details / Edit note</Link>
+        <div className="toolbar">
+          <div className="chips">
+            <button
+              className={`chip ${filter === 'All' ? 'active' : ''}`}
+              onClick={() => setFilter('All')}
+            >
+              All
+            </button>
+            {rarityChances.map((r) => (
+              <button
+                key={r.rarity}
+                className={`chip ${filter === r.rarity ? 'active' : ''}`}
+                style={{ '--c': r.color }}
+                onClick={() => setFilter(r.rarity)}
+              >
+                {r.rarity}
+              </button>
+            ))}
+          </div>
 
-          <button onClick={() => handleSell(item)}>Sell</button>
+          <select value={sort} onChange={(e) => setSort(e.target.value)}>
+            <option value="rarest">Rarest first</option>
+            <option value="newest">Newest first</option>
+          </select>
         </div>
-      ))}
+
+        {items.length === 0 && (
+          <p className="status">Your inventory is empty. Open a case first!</p>
+        )}
+
+        {items.length > 0 && shown.length === 0 && (
+          <p className="status">No skins with this rarity yet.</p>
+        )}
+
+        <div className="tiles">
+          {shown.map((item) => {
+            const { weapon, finish } = splitName(item.name)
+
+            return (
+              <div key={item.id} className="tile" style={{ '--c': item.color }}>
+                <Link
+                  to={`/inventory/${item.id}`}
+                  className="tile-link"
+                  title={`${item.name} (${item.rarity})`}
+                >
+                  <img src={item.image} alt={item.name} />
+                  <span className="tile-weapon">{weapon}</span>
+                  <span className="tile-finish">{finish}</span>
+                </Link>
+
+               <button
+  className="tile-sell"
+  onClick={() => handleDelete(item)}
+  title="Delete this skin"
+>
+  Delete
+</button>
+              </div>
+            )
+          })}
+        </div>
+      </section>
     </div>
   )
 }

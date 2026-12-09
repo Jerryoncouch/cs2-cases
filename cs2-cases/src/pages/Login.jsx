@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router'
+import Banner from '../components/Banner'
 
 export default function Login({ onLogin }) {
   const [username, setUsername] = useState('')
@@ -19,24 +20,30 @@ export default function Login({ onLogin }) {
   }
 
   return (
-    <form onSubmit={handleSubmit}>
-      <h1>Login</h1>
+    <div>
+      <Banner title="Login" subtitle="Log in to see your inventory." />
 
-      <input
-        value={username}
-        onChange={(e) => setUsername(e.target.value)}
-        placeholder="Username"
-      />
+      <section className="section">
+        <form onSubmit={handleSubmit}>
+          <input
+            value={username}
+            onChange={(e) => setUsername(e.target.value)}
+            placeholder="Username"
+          />
 
-      <input
-        type="password"
-        value={password}
-        onChange={(e) => setPassword(e.target.value)}
-        placeholder="Password"
-      />
+          <input
+            type="password"
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+            placeholder="Password"
+          />
 
-      <button type="submit">Log in</button>
-      {error && <p>{error}</p>}
-    </form>
+          <button type="submit" className="green">
+            Log in
+          </button>
+          {error && <p className="error">{error}</p>}
+        </form>
+      </section>
+    </div>
   )
 }

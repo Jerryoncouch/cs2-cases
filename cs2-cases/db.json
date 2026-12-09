@@ -21,16 +21,6 @@
       "id": "Xs0f5puLdNI"
     },
     {
-      "name": "Glock-18 | Block-18",
-      "rarity": "Restricted",
-      "color": "#8847ff",
-      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2kpnj9h1c4_2tY5tvMvmQBVidzuByouhoQRa_nBovp3PXzov9cyjDbwckXMMkF7IIthOwwNDmY-rq4AzfjItMyH_9iC0YuC04_a9cBk5_kH3q",
-      "caseName": "Kilowatt Case",
-      "openedAt": "2026-12-09T10:31:55.170Z",
-      "note": "",
-      "id": "tGjmTCk-6ko"
-    },
-    {
       "name": "Nova | Dark Sigil",
       "rarity": "Mil-Spec Grade",
       "color": "#4b69ff",
@@ -89,6 +79,86 @@
       "openedAt": "2026-12-09T12:28:02.468Z",
       "note": "",
       "id": "mPhSCSF-hBM"
+    },
+    {
+      "name": "Desert Eagle | Naga",
+      "rarity": "Restricted",
+      "color": "#8847ff",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk7uORbKFsJ_yWMWmRxu9JvOhuRz39zEx06jjWm4n8Ii6WPFQhA5YjE7MJskPrwdTuZb7htlHbg9oTzCn2hjQJsHhQd9ynBw",
+      "caseName": "Chroma Case",
+      "openedAt": "2026-12-09T12:56:34.854Z",
+      "note": "",
+      "id": "Zq982FfCLP0"
+    },
+    {
+      "name": "Zeus x27 | Olympus",
+      "rarity": "Classified",
+      "color": "#d32ce6",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLln4Xl7x1B6ue9V7BlNf6XC3WvxuFyj-1gSCGn2xl2sm7XnI6hdC-XPAcmXsF2RLIP4xbslty2NLvqswePjYlEySn33S9XrnE8cYTqlUY",
+      "caseName": "Kilowatt Case",
+      "openedAt": "2026-12-09T13:04:56.478Z",
+      "note": "",
+      "id": "2rjvbRPw6Ig"
+    },
+    {
+      "name": "Nova | Dark Sigil",
+      "rarity": "Mil-Spec Grade",
+      "color": "#4b69ff",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL_kYDhwixU-fORbLZsK_uSHFicyOl-pK8xG3q1lk0l4m2HmI6odXiRbwF1CJchQbEI4RK8kNPiMb-24A3W3YoX02yg2YjfpjSA",
+      "caseName": "Kilowatt Case",
+      "openedAt": "2026-12-09T13:05:04.757Z",
+      "note": "",
+      "id": "BpQKk4pt4lg"
+    },
+    {
+      "name": "MP9 | Deadly Poison",
+      "rarity": "Mil-Spec Grade",
+      "color": "#4b69ff",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8js_f_jdk4uL3V6BoIfSfF1iAzudlv-9WQyC0nQlpsm3Vy9f4eXvEPwcoCcNyQOBY5EWxwN3gNru0tFGK2d5Mny__iS8c5zErvbjRwweEJA",
+      "caseName": "Chroma Case",
+      "openedAt": "2026-12-09T13:05:13.924Z",
+      "note": "",
+      "id": "cv7H7T4bo4E"
+    },
+    {
+      "name": "Glock-18 | Catacombs",
+      "rarity": "Mil-Spec Grade",
+      "color": "#4b69ff",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2kpnj9h1Y-s2pZKtuK8-XC2aEyfp5vO1WQyC0nQlptWWDzIz8dy6QalMgXsMiQbEJtRjskdW2M7nn71Dcj49Fm3qsiClB7jErvbhnnfwjgw",
+      "caseName": "Chroma Case",
+      "openedAt": "2026-12-09T13:05:21.444Z",
+      "note": "",
+      "id": "S2ELRpZf7iw"
+    },
+    {
+      "name": "Nova | Dark Sigil",
+      "rarity": "Mil-Spec Grade",
+      "color": "#4b69ff",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL_kYDhwixU-fORbLZsK_uSHFicyOl-pK8xG3q1lk0l4m2HmI6odXiRbwF1CJchQbEI4RK8kNPiMb-24A3W3YoX02yg2YjfpjSA",
+      "caseName": "Kilowatt Case",
+      "openedAt": "2026-12-09T13:34:34.233Z",
+      "note": "",
+      "id": "ExZnYaglovM"
+    },
+    {
+      "name": "Dual Berettas | Hideout",
+      "rarity": "Mil-Spec Grade",
+      "color": "#4b69ff",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL0kp_0-B1f-vOiV6ZoMvWHGmaD_uJzpOloQxa0hxQpjDGMnYftb3-WbQ92WcZ4EeFZs0TtxIfvZr_m7wXW2I0TySv93ywd5yxu5-0FAPE7uvqA-FxXgtE",
+      "caseName": "Kilowatt Case",
+      "openedAt": "2026-12-09T13:34:41.514Z",
+      "note": "",
+      "id": "i-QTAZKHinM"
+    },
+    {
+      "name": "MAC-10 | Light Box",
+      "rarity": "Mil-Spec Grade",
+      "color": "#4b69ff",
+      "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8n5WxrR1W7vH_OJtkLPyGHW6fz9F6ueZhW2e2lBsk4WvXw974diiSblV1DMBxRrEJu0PrwNy1Mruw4gKK3d0TynmskGoXuUBgCcQQ",
+      "caseName": "Kilowatt Case",
+      "openedAt": "2026-12-09T14:11:30.793Z",
+      "note": "",
+      "id": "BqjTIm0ALug"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
