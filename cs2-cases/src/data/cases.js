@@ -1,5 +1,5 @@
-// Daten aus der ByMykel CSGO-API (crates.json), gekuerzt auf wenige Skins pro Case.
-// Bilder sind Links auf Steam-Server, deshalb braucht die App Internet.
+// Daten aus der ByMykel CSGO-API (crates.json), gekürzt auf wenige Skins pro Case.
+// Bilder sind Links auf Steam-Server deshalb braucht die App Internet.
 
 // Chancen pro Rarity in Prozent (wie im Spiel, ergibt zusammen 100)
 export const rarityChances = [
