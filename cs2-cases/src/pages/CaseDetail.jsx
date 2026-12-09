@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { useParams } from 'react-router'
 import { cases, rarityChances } from '../data/cases'
 
@@ -20,6 +21,7 @@ function drawSkin(skins) {
 
 export default function CaseDetail() {
   const { id } = useParams()
+  const [drawnSkin, setDrawnSkin] = useState(null)
   const currentCase = cases.find((c) => c.id === id)
 
   if (!currentCase) {
@@ -28,7 +30,7 @@ export default function CaseDetail() {
 
   function handleOpen() {
     const skin = drawSkin(currentCase.skins)
-    console.log(skin)
+    setDrawnSkin(skin)
   }
 
   return (
@@ -36,6 +38,15 @@ export default function CaseDetail() {
       <h1>{currentCase.name}</h1>
       <img src={currentCase.image} alt={currentCase.name} width="150" />
       <button onClick={handleOpen}>Open case</button>
+
+      {drawnSkin && (
+        <div style={{ border: `4px solid ${drawnSkin.color}` }}>
+          <h2>You got:</h2>
+          <img src={drawnSkin.image} alt={drawnSkin.name} width="250" />
+          <p>{drawnSkin.name}</p>
+          <p>{drawnSkin.rarity}</p>
+        </div>
+      )}
 
       <h2>Contents</h2>
       {currentCase.skins.map((skin) => (
