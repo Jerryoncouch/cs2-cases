@@ -1,18 +1,18 @@
-
 import { useState, useEffect } from 'react'
+import { Link } from 'react-router'
 
 export default function Inventory() {
   const [items, setItems] = useState([])
   const [loading, setLoading] = useState(true)
-  const [error, setError] = useState("")
+  const [error, setError] = useState('')
 
   useEffect(() => {
     async function loadInventory() {
       try {
-        const response = await fetch("http://localhost:3000/inventory")
+        const response = await fetch('http://localhost:3000/inventory')
 
         if (!response.ok) {
-          throw new Error("Could not load inventory")
+          throw new Error('Could not load inventory')
         }
 
         const data = await response.json()
@@ -28,22 +28,17 @@ export default function Inventory() {
   }, [])
 
   async function handleSell(item) {
-    const confirmed = window.confirm(
-      "Do you really want to sell this skin?"
-    )
+    const confirmed = window.confirm('Do you really want to sell this skin?')
 
     if (!confirmed) return
 
     try {
-      const response = await fetch(
-        `http://localhost:3000/inventory/${item.id}`,
-        {
-          method: "DELETE"
-        }
-      )
+      const response = await fetch(`http://localhost:3000/inventory/${item.id}`, {
+        method: 'DELETE',
+      })
 
       if (!response.ok) {
-        throw new Error("Could not sell skin")
+        throw new Error('Could not sell skin')
       }
 
       setItems(items.filter((i) => i.id !== item.id))
@@ -71,9 +66,9 @@ export default function Inventory() {
           <p>{item.rarity}</p>
           <p>{item.caseName}</p>
 
-          <button onClick={() => handleSell(item)}>
-            Sell
-          </button>
+          <Link to={`/inventory/${item.id}`}>View details / Edit note</Link>
+
+          <button onClick={() => handleSell(item)}>Sell</button>
         </div>
       ))}
     </div>

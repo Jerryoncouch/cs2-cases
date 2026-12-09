@@ -1,4 +1,3 @@
-
 import { useState } from 'react'
 import { useParams } from 'react-router'
 import { cases, rarityChances } from '../data/cases'
@@ -26,17 +25,11 @@ function drawSkin(skins) {
 export default function CaseDetail() {
   const { id } = useParams()
   const [drawnSkin, setDrawnSkin] = useState(null)
+  const [error, setError] = useState('')
   const currentCase = cases.find((c) => c.id === id)
 
   if (!currentCase) {
     return <p>Case not found</p>
-  }
-
-  async function handleOpen() {
-    const skin = drawSkin(currentCase.skins)
-    setDrawnSkin(skin)
-
-    await saveSkin(skin)
   }
 
   async function saveSkin(skin) {
@@ -47,29 +40,39 @@ export default function CaseDetail() {
       image: skin.image,
       caseName: currentCase.name,
       openedAt: new Date().toISOString(),
-      note: ""
+      note: '',
     }
 
-    const response = await fetch("http://localhost:3000/inventory", {
-      method: "POST",
+    const response = await fetch('http://localhost:3000/inventory', {
+      method: 'POST',
       headers: {
-        "Content-Type": "application/json"
+        'Content-Type': 'application/json',
       },
-      body: JSON.stringify(newItem)
+      body: JSON.stringify(newItem),
     })
 
     if (!response.ok) {
-      throw new Error("Could not save skin")
+      throw new Error('Could not save skin')
+    }
+  }
+
+  async function handleOpen() {
+    const skin = drawSkin(currentCase.skins)
+    try {
+      await saveSkin(skin)
+      setDrawnSkin(skin)
+      setError('')
+    } catch {
+      setError('Could not save skin. Is the server running?')
     }
   }
 
   return (
     <div>
       <h1>{currentCase.name}</h1>
-
       <img src={currentCase.image} alt={currentCase.name} width="150" />
-
       <button onClick={handleOpen}>Open case</button>
+      {error && <p>{error}</p>}
 
       {drawnSkin && (
         <div style={{ border: `4px solid ${drawnSkin.color}` }}>
@@ -81,7 +84,6 @@ export default function CaseDetail() {
       )}
 
       <h2>Contents</h2>
-
       {currentCase.skins.map((skin) => (
         <div key={skin.id} style={{ border: `2px solid ${skin.color}` }}>
           <img src={skin.image} alt={skin.name} width="100" />
